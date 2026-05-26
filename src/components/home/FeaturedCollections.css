@@ -1,0 +1,115 @@
+.collections-section {
+  padding: var(--space-10) var(--space-4);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--color-black);
+  margin-bottom: var(--space-2);
+}
+
+.section-subtitle {
+  color: var(--color-black-light);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.collection-card {
+  group: collection;
+  cursor: pointer;
+}
+
+.collection-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  border: 1px solid rgba(184, 145, 70, 0.2);
+  margin-bottom: var(--space-4);
+}
+
+.img-placeholder {
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-ivory);
+  background-image: url('https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?auto=format&fit=crop&q=80&w=800');
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.collection-card:nth-child(2) .img-placeholder {
+  background-image: url('https://images.unsplash.com/photo-1599643478524-fb66f7ca165b?auto=format&fit=crop&q=80&w=800');
+}
+
+.collection-card:nth-child(3) .img-placeholder {
+  background-image: url('https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&q=80&w=800');
+}
+
+.collection-card:hover .img-placeholder {
+  transform: scale(1.05);
+}
+
+.collection-info {
+  text-align: center;
+}
+
+.collection-info h3 {
+  font-family: var(--font-cinzel);
+  font-size: 1.5rem;
+  color: var(--color-black-matte);
+  margin-bottom: var(--space-1);
+  transition: var(--transition-smooth);
+}
+
+.collection-card:hover .collection-info h3 {
+  color: var(--color-gold-dark);
+}
+
+.collection-info p {
+  color: var(--color-black-light);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-3);
+}
+
+.btn-link {
+  color: var(--color-gold-dark);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.btn-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-gold-dark);
+  transition: var(--transition-smooth);
+}
+
+.collection-card:hover .btn-link::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .collections-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+}

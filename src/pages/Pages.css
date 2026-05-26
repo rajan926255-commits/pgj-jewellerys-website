@@ -1,0 +1,227 @@
+/* src/pages/Pages.css */
+.page-container {
+  padding: var(--space-10) 0;
+  min-height: 80vh;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: var(--space-2);
+}
+
+.page-subtitle {
+  text-align: center;
+  color: var(--color-black-light);
+  margin-bottom: var(--space-8);
+  font-size: 1.125rem;
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-6);
+}
+
+.product-card {
+  background: var(--color-white);
+  border: var(--border-light);
+  transition: var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--color-gold-light);
+}
+
+.product-image-container {
+  width: 100%;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition-slow);
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.product-name {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-1);
+}
+
+.product-price {
+  color: var(--color-gold-antique);
+  font-weight: 500;
+}
+
+/* PDP (Product Detail Page) */
+.product-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .product-detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.product-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.product-main-image {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border: var(--border-light);
+}
+
+.product-detail-info {
+  position: sticky;
+  top: 100px;
+}
+
+.product-detail-title {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.product-detail-price {
+  font-size: 1.5rem;
+  color: var(--color-gold-antique);
+  margin-bottom: var(--space-4);
+}
+
+.product-detail-desc {
+  color: var(--color-black-light);
+  margin-bottom: var(--space-6);
+  line-height: 1.8;
+}
+
+.spec-list {
+  margin-bottom: var(--space-6);
+  border-top: var(--border-light);
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-3) 0;
+  border-bottom: var(--border-light);
+}
+
+.spec-label {
+  color: var(--color-black-light);
+}
+
+.spec-value {
+  font-weight: 500;
+}
+
+.product-actions {
+  display: flex;
+  gap: var(--space-4);
+}
+
+/* Simple Banner Pages */
+.hero-banner {
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--color-white);
+  position: relative;
+  margin-bottom: var(--space-8);
+}
+
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: var(--space-4);
+}
+
+.hero-banner-title {
+  font-size: 4rem;
+  color: var(--color-white);
+  margin-bottom: var(--space-2);
+}
+
+.hero-banner-text {
+  font-size: 1.25rem;
+}
+
+/* Forms */
+.appointment-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--color-white);
+  padding: var(--space-6);
+  border: var(--border-light);
+  box-shadow: var(--shadow-light);
+}
+
+.form-group {
+  margin-bottom: var(--space-4);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+}
+
+.form-control {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--color-beige-dark);
+  font-family: inherit;
+  background: var(--color-ivory);
+  transition: var(--transition-smooth);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--color-gold-antique);
+  background: var(--color-white);
+}
+
+.appointment-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto var(--space-8);
+}
